@@ -467,14 +467,14 @@ This makes the system useful not only for attack detection, but also for **inter
 
 ## 👨‍💻 Team Members
 
+- **[R Anaghskanda Bharadwaj](https://github.com/Anagh-007)**
 - **Samanyu Manohar**
 - **Srushti Sunil**
-- **R Anaghskanda Bharadwaj**
 
 Computer Science & Engineering  
 RV Institute of Technology and Management
 
-GitHub: [Samanyu-16](https://github.com/Samanyu-16)
+GitHub: [Anagh-007](https://github.com/Anagh-007)
 
 ---
 
